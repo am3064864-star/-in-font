@@ -1,0 +1,202 @@
+body{
+    display: flex;
+    max-width: 1200px;
+    margin: auto;
+}
+.imges img {
+    max-width: 30px;
+    margin:10px ;
+    border-radius: 30px;
+}
+.fa-timeline button {
+    margin: 10px;
+    padding: 10px;
+    color: #d0d0d0;
+    background: #3405ce;
+    border: 0px;
+    
+}
+.my-ommed {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+.my-ommed h2 {
+    color: #3405ce;
+}
+.fa-inbox {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+}
+.box{
+   display: flex;
+   flex-wrap: wrap;
+   gap: 10px;
+   
+}
+.in-box{
+    display: flex;
+    background-color: aliceblue;
+    box-shadow: 10px 5px 10px #3405ce3d;
+    padding: 10px;
+    gap: 20px;
+    border: 0px;
+    border-radius: 10px;
+    max-width: 440px;
+}
+.icon {
+    display: flex;
+    justify-content: space-between;
+}
+.icon p {
+      background-color: #ececec;
+      padding: 2px 7px;
+      margin: 10px;
+      border: 0px;
+      border-radius: 6px;
+}
+.icon a {
+    text-decoration: none;
+    color: #000;
+}
+.icon button {
+    border-radius: 20px;
+    border: 0px;
+    background-color: #87dcef;
+    color: #3405ce;
+    margin: 6px;
+}
+.fa-indian-rupee{
+     display: flex;
+     align-items: center;
+}
+.fa-indian-rupee h4{
+    margin: 0px;
+    padding: 0px;
+}
+.month{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.month h2 {
+     color: #1228ce;
+}
+
+.fa-search{
+    max-width: 500px;
+}
+.DIV{
+    display: flex;
+    padding: 10px;
+    gap: 10px;
+}
+.in-font{
+    border-radius: 20px;
+    margin: 10px;
+    padding: 10px;
+}
+
+.card-see{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+.in-card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.in-card p {
+    margin: 5px 0px 0px 0px ;
+}
+.iie p {
+    margin: 0px 0px 0px 50px;
+}
+.fa-indian-rupee{
+    padding: 10px;
+    justify-content: end;
+}
+.all{
+    display: flex;
+    flex-wrap: wrap;
+    background-color: rgb(243, 243, 243);
+    box-shadow: 0 2px 7px;
+    padding: 5px;
+    border-radius: 15px;
+    justify-content: center;
+    padding: 20px;
+}
+.fa-inbox select {
+    border: 0px;
+    background-color: aliceblue;
+    padding:  5px 10px;
+    border-radius: 10px;
+}
+.fa-timeline {
+    padding: 0px;
+    margin: 0px;
+}
+.fa-landmark {
+    margin: 50px 0px 0px 0px ;
+}
+.fa-info-circle {
+    width: 120px;
+    height: 800px;
+    background-color: #3405ce;
+    margin-right:0px ;
+    box-sizing: border-box;
+    color: #fff;
+    overflow: hidden;
+    border-radius: 8px 0 0 8px;
+    border-right:none;
+    transition: .75s ease;
+}
+.fa-info-circle:hover{
+    width: 300px;
+}
+.fa-timeline div {
+     padding: 0px;
+}
+.in-boxi{
+    display: flex;
+    background-color: aliceblue;
+    padding: 10px;
+    gap: 20px;
+    border: 0px;
+    border-radius: 10px;
+    max-width: 440px;
+}
+.in-color a {
+   text-decoration: none;
+    color: #fff;
+}
+.if-div{
+    display: flex;
+}
+ul{
+    list-style: none;
+    padding: 15px
+}
+ul li a {
+    display: block;
+    padding: 10px;
+    margin: 10px 0px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+ul li a:hover{
+    background-color: #d0d0d0;
+}
+ul li a i{
+    font-size: 22px;
+}
+.a-i{ 
+    margin-top: 100px;
+}
